@@ -58,6 +58,8 @@ Check every line for **relevance**: does it still bear on what the skill does?
 
 Then hunt **no-ops** sentence by sentence, not just line by line: run the no-op test on each sentence in isolation, and when one fails, delete the whole sentence rather than trim words from it. Be aggressive — most prose that fails should go, not be rewritten.
 
+The same test applies one level up, to the skill itself. A skill **earns its place** only if you can state, in one sentence, the concrete gap it closes or the failure mode it fixes — and, once it's running, point to evidence that it did: a regression it caught, a drift a validator flagged, a task it carried start to finish. No stated reasoning, no skill: don't let it sit on a hunch until the next pruning pass — cut it now.
+
 ## Leading words
 
 A **leading word** is a compact concept already living in the model's pretraining that the agent thinks with while running the skill (e.g. _lesson_, _fog of war_, _tracer bullets_). Repeated throughout the text (though not necessarily - a strong leading word might only be needed once), it accumulates a distributed definition and anchors a whole region of behaviour in the fewest tokens, by recruiting priors the model already holds.
